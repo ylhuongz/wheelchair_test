@@ -4,6 +4,8 @@
 A ROS 2-based autonomous wheelchair navigation and simulation project built with Gazebo and RViz using SLAM Toolbox and Nav2.
 Featuring 2D/3D sensor integration, SLAM mapping, and Nav2 autonomous navigation.
 
+Test and validate on a Raspberry Pi 5 and ESP32 with a depth camera, LiDAR, and ultrasonic sensors.
+
 Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
 ## Main Components
