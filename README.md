@@ -18,22 +18,14 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
 ---
 
-## 📽️ Demos & Visualizations
-
-### Simulation Overview (Gazebo & RViz)
-<!-- Replace the link below with your image or GIF -->
-<p align="center">
-  <img src="docs/SLAM Sim.gif" alt="Simulation Demo" width="80%">
-</p>
-
-### SLAM & Autonomous Navigation
+### Visualizations
 | Mapping with SLAM Toolbox | Autonomous Navigation (Nav2) |
 | :---: | :---: |
 | <img src="docs/SLAM Mapping.gif" alt="SLAM Reference" width="100%"> | <img src="docs/NAV2.gif" alt="Nav2 Reference" width="72%"> |
 | **Ultrasonic Local Costmap** |
 | <img src="docs/Ultrasonic Local Costmap.gif" alt="SLAM Reference" width="100%"> |
 
-> **Note:** Video demo can be found in the [`docs/`](docs/) folder.
+> <!-- **Note:** Video demo can be found in the [`docs/`](docs/) folder. -->
 
 ---
 
