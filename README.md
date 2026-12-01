@@ -1,7 +1,7 @@
 # Autonomous Wheelchair
 **CCNY Senior Design Project Spring 2026 - Fall 2026**
 
-A ROS 2-based autonomous wheelchair navigation and simulation project built with Gazebo, RViz, SLAM Toolbox, and Nav2.
+A ROS 2-based autonomous wheelchair navigation and simulation project built with Gazebo and RViz using SLAM Toolbox and Nav2.
 Featuring 2D/3D sensor integration, SLAM mapping, and Nav2 autonomous navigation.
 
 Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
