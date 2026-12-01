@@ -6,6 +6,14 @@ Featuring 2D/3D sensor integration, SLAM mapping, and Nav2 autonomous navigation
 
 Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
+## Main Components
+- Raspberry Pi 5 8GB
+- AI Hat (Hailo 8 13 TOP)
+- ESP32-S3 Plus
+- Depth Camera (D455 Rugged IMU IP65)
+- Lidar Sensor (FHL-LD19 Plus)
+- Ultrasonic Sensors (HC-SR04)
+
 ---
 
 ## 📽️ Demos & Visualizations
