@@ -48,7 +48,7 @@
                     <max>4.0</max>
                 </range>
             </lidar>
-                <topic>ultrasonic0/scan</topic>
+                <topic>ultrasonic0/range</topic>
                 <gz_frame_id>ultrasonic0_link</gz_frame_id>
         </sensor>
     </gazebo>
