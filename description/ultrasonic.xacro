@@ -4,13 +4,13 @@
     <joint name="ultrasonic0_joint" type="fixed">
         <parent link="chassis"/>
         <child link="ultrasonic0_link"/>
-        <origin xyz="${chassis_length+0.01} -${chassis_width/2-0.02} ${chassis_height/2}" rpy="0 0 0"/>
+        <origin xyz="${caster_x + 0.02} -${seat_width/2 + 0.01} ${seat_height - caster_wheel_radius*1.3}" rpy="0 0 0"/>
     </joint>
 
     <link name="ultrasonic0_link">
         <visual>
             <geometry>
-                <box size="0.02 0.04 0.02"/>
+                <box size="0.02 0.02 0.04"/>
             </geometry>
             <material name="blue"/>
         </visual>
@@ -56,13 +56,13 @@
     <joint name="ultrasonic1_joint" type="fixed">
         <parent link="chassis"/>
         <child link="ultrasonic1_link"/>
-        <origin xyz="${chassis_length+0.01} ${chassis_width/2-0.02} ${chassis_height/2}" rpy="0 0 0"/>
+        <origin xyz="${caster_x + 0.02} ${seat_width/2 + 0.01} ${seat_height - caster_wheel_radius*1.3}" rpy="0 0 0"/>
     </joint>
 
     <link name="ultrasonic1_link">
         <visual>
             <geometry>
-                <box size="0.02 0.04 0.02"/>
+                <box size="0.02 0.02 0.04"/>
             </geometry>
             <material name="blue"/>
         </visual>
@@ -108,13 +108,13 @@
     <joint name="ultrasonic2_joint" type="fixed">
         <parent link="chassis"/>
         <child link="ultrasonic2_link"/>
-        <origin xyz="${chassis_length-0.02} ${chassis_width/2+0.01} ${chassis_height/2}" rpy="0 0 ${pi/2}"/>
+        <origin xyz="${caster_x} -${seat_width/2 + 0.03} ${seat_height - caster_wheel_radius*1.3}" rpy="0 0 ${pi/2}"/>
     </joint>
 
     <link name="ultrasonic2_link">
         <visual>
             <geometry>
-                <box size="0.02 0.04 0.02"/>
+                <box size="0.02 0.02 0.04"/>
             </geometry>
             <material name="blue"/>
         </visual>
@@ -160,19 +160,19 @@
     <joint name="ultrasonic3_joint" type="fixed">
         <parent link="chassis"/>
         <child link="ultrasonic3_link"/>
-        <origin xyz="${chassis_length-0.02} -${chassis_width/2+0.01} ${chassis_height/2}" rpy="0 0 -${pi/2}"/>
+        <origin xyz="${caster_x} ${seat_width/2 + 0.03} ${seat_height - caster_wheel_radius*1.3}" rpy="0 0 -${pi/2}"/>
     </joint>
 
     <link name="ultrasonic3_link">
         <visual>
             <geometry>
-                <box size="0.02 0.04 0.02"/>
+                <box size="0.02 0.02 0.04"/>
             </geometry>
             <material name="blue"/>
         </visual>
         <collision>
             <geometry>
-                <box size="0.02 0.04 0.02"/>
+                <box size="0.02 0.02 0.04"/>
             </geometry>
         </collision>
         <xacro:inertial_box mass="0.1" x="0.02" y="0.04" z="0.02">
@@ -209,7 +209,7 @@
         </sensor>
     </gazebo>
 
-    <joint name="ultrasonic4_joint" type="fixed">
+    <!-- <joint name="ultrasonic4_joint" type="fixed">
         <parent link="chassis"/>
         <child link="ultrasonic4_link"/>
         <origin xyz="-0.01 -${chassis_width/2-0.02} ${chassis_height/2}" rpy="0 0 -${pi}"/>
@@ -282,9 +282,9 @@
         <xacro:inertial_box mass="0.1" x="0.02" y="0.04" z="0.02">
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_box>
-    </link>
+    </link> -->
 
-    <gazebo reference="ultrasonic5_link">
+    <!-- <gazebo reference="ultrasonic5_link">
 
         <sensor name="ultrasonic5_sensor" type="gpu_lidar">
             <pose> 0 0 0 0 0 0 </pose>
@@ -311,6 +311,6 @@
                 <topic>ultrasonic5/scan</topic>
                 <gz_frame_id>ultrasonic5_link</gz_frame_id>
         </sensor>
-    </gazebo>
+    </gazebo> -->
 
 </robot>
