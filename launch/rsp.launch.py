@@ -29,6 +29,12 @@ def generate_launch_description():
         parameters=[params]
     )
 
+    rviz = Node(
+        package='rviz2',
+        executable='rviz2',
+        output='screen'
+    )
+
     joint_state_publisher_gui = Node(
         package='joint_state_publisher_gui',
         executable='joint_state_publisher_gui',
@@ -43,5 +49,6 @@ def generate_launch_description():
             description='Use sim time if true'),
 
         node_robot_state_publisher,
-        joint_state_publisher_gui   # use when testing components
+        # rviz,
+        # joint_state_publisher_gui   # use when testing components
     ])
