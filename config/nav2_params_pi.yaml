@@ -214,7 +214,7 @@ local_costmap:
       height: 6
       resolution: 0.05
       footprint: "[[0.91, 0.345], [0.91, -0.345], [-0.30, -0.345], [-0.30, 0.345]]"   # chair outline from base_link (axle); MEASURE to confirm
-      plugins: ["voxel_layer", "range_layer", "inflation_layer"]
+      plugins: ["voxel_layer", "range_layer0", "range_layer1", "inflation_layer"]
       inflation_layer:
         plugin: "nav2_costmap_2d::InflationLayer"
         cost_scaling_factor: 5.0
@@ -269,20 +269,32 @@ local_costmap:
       # (sensor_msgs/Range, frame ultrasonic_link, 0.02-4.0 m). Short-range bumper for things the
       # camera misses: inside its 0.4 m near blind zone, glass, thin chair legs.
       # Values are Huong's (commit 227402c) except clear_on_max_reading, see below.
-      range_layer:
+      range_layer0:
         plugin: "nav2_costmap_2d::RangeSensorLayer"
         enabled: True
         topics: ["/ultrasonic0/range"]
-        input_sensor_type: "VARIABLE"
+        input_sensor_type: "VARIABLE"   # measures varying distances
         phi: 1.2
         inflate_cone: 1.0
-        clear_threshold: 0.2
-        mark_threshold: 0.8
+        clear_threshold: 0.15   # lower makes harder to clear obstacles
+        mark_threshold: 0.70    # lower makes easier to detect obstacles
         # True (Huong had false): her node reports 4.0 m (= max_range) when nothing is in range and
         # comments "costmap clear". In Nav2 Jazzy's RangeSensorLayer (VARIABLE type), false makes a
         # max-range reading count as a HIT, i.e. a phantom obstacle 4 m ahead every time nothing is
         # there. True treats it as "clear the whole cone", which is what her node intends.
         clear_on_max_reading: True
+        no_readings_timeout: 0.5    # timeout after 5 measurements
+      range_layer1:
+        plugin: "nav2_costmap_2d::RangeSensorLayer"
+        enabled: True
+        topics: ["/ultrasonic1/range"]
+        input_sensor_type: "VARIABLE"   # measures varying distances
+        phi: 1.2
+        inflate_cone: 1.0
+        clear_threshold: 0.15   # lower makes harder to clear obstacles
+        mark_threshold: 0.70    # lower makes easier to detect obstacles
+        clear_on_max_reading: True
+        no_readings_timeout: 0.5    # timeout after 5 measurements
       always_send_full_costmap: True
 
 global_costmap:
