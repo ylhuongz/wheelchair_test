@@ -1,7 +1,7 @@
 # Autonomous Wheelchair
 **CCNY Senior Design Project Spring 2026 - Fall 2026**
 
-A ROS 2-based autonomous wheelchair navigation and simulation project built with Gazebo and RViz using SLAM Toolbox and Nav2.
+A ROS 2-based self-driving wheelchair navigation and simulation project built with Gazebo and RViz using SLAM Toolbox and Nav2.
 Featuring 2D/3D sensor integration, SLAM mapping, and Nav2 autonomous navigation.
 
 Test and validate on a Raspberry Pi 5 and ESP32 with a depth camera, LiDAR, and ultrasonic sensors.
@@ -41,7 +41,7 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
 
 
-## 🚀 Key Features
+## Key Features
 
 - **Custom Robot Model:** Wheelchair URDF/Xacro modeling with physical parameters and sensor attachments.
 - **Gazebo Simulation:** Custom world environment and differential drive controller integration.
@@ -50,7 +50,7 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
 ---
 
-## 🛠️ Prerequisites & Installation
+## Prerequisites & Installation
 
 ### Dependencies
 Ensure you have the following installed on your system (Assumed ROS 2 Jazzy is already installed):
@@ -88,7 +88,7 @@ source install/setup.bash
 
 ---
 
-## 💻 Running the Simulation
+## Running the Simulation
 
 Run the following commands in **separate terminal windows** (ensure `source install/setup.bash` is run in each terminal before executing):
 
@@ -147,7 +147,7 @@ For local costmap, *Fixed Frame* set to "Odom"
 
 ---
 
-## 🙏 Acknowledgements & Credits
+## Acknowledgements & Credits
 
 This project builds upon the foundational tutorials, architecture, and code provided by:
 * **Josh Newans** ([@joshnewans](https://github.com/joshnewans)) and the **[Articulated Robotics](https://www.youtube.com/@ArticulatedRobotics)** YouTube channel.
