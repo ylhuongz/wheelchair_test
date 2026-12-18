@@ -28,7 +28,7 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 ## Hardware Integration
 | Power Distribution Wired System | Circuit Diagram |
 | :---: | :---: |
-| <img src="docs/Wired%20Power%20Distribution$20System.jpg" alt="24V LiFePO4 Power Distribution and Embedded Control Testbench" width="100%"> | <img src="docs/Circuit%20Diagram.jpg" alt="Circuit Diagram Reference" width="100%"> |
+| <img src="docs/Wired%20Power%20Distribution%20System.jpg" alt="24V LiFePO4 Power Distribution and Embedded Control Testbench" width="100%"> | <img src="docs/Circuit%20Diagram.jpg" alt="Circuit Diagram Reference" width="100%"> |
 | *24V LiFePo4 power distribution and embedded motor control.* |
 
 ---
