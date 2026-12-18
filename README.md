@@ -18,16 +18,28 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
 ---
 
-### Visualizations
+## Simulations
 | Mapping with SLAM Toolbox | Autonomous Navigation (Nav2) |
 | :---: | :---: |
-| <img src="docs/SLAM Mapping.gif" alt="SLAM Reference" width="100%"> | <img src="docs/Nav2 Autonomous Navigation.gif" alt="Nav2 Reference" width="100%"> |
+| <img src="docs/SLAM%20Mapping.gif" alt="SLAM Mapping Reference" width="100%"> | <img src="docs/Nav2%20Autonomous%20Navigation.gif" alt="Nav2 Autonomous Navigation Reference" width="100%"> |
+
+---
+
+## Hardware Integration
+| Power Distribution Wired System | Circuit Diagram |
+| :---: | :---: |
+| <img src="docs/Wired%20Power%20Distribution$20System.jpg" alt="24V LiFePO4 Power Distribution and Embedded Control Testbench" width="100%"> | <img src="docs/Circuit%20Diagram.jpg" alt="Circuit Diagram Reference" width="100%"> |
+| *24V LiFePo4 power distribution and embedded motor control.* |
+
+---
+
 | **Ultrasonic Local Costmap** |
-| <img src="docs/Ultrasonic Local Costmap.gif" alt="SLAM Reference" width="100%"> |
+| :---: |
+| <img src="docs/Ultrasonic%20Local%20Costmap.gif" alt="Ultrasonic Local Costmap Reference" width="100%" align="center"> |
 
 > <!-- **Note:** Video demo can be found in the [`docs/`](docs/) folder. -->
 
----
+
 
 ## 🚀 Key Features
 
