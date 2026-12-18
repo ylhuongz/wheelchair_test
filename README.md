@@ -8,14 +8,6 @@ Test and validate on a Raspberry Pi 5 and ESP32 with a depth camera, LiDAR, and 
 
 Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 
-## Main Components
-- Raspberry Pi 5 8GB
-- AI Hat (Hailo 8 13 TOP)
-- ESP32-S3 Plus
-- Depth Camera (D455 Rugged IMU IP65)
-- Lidar Sensor (FHL-LD19 Plus)
-- Ultrasonic Sensors (HC-SR04)
-
 ---
 
 ## Simulations
@@ -26,6 +18,14 @@ Built for **ROS 2 Jazzy Jalisco** and **Gazebo Harmonic** (`gz-sim`).
 ---
 
 ## Hardware Integration
+### Main Components
+- Raspberry Pi 5 8GB
+- AI Hat (Hailo 8 13 TOP)
+- ESP32-S3 Plus
+- Depth Camera (D455 Rugged IMU IP65)
+- Lidar Sensor (FHL-LD19 Plus)
+- Ultrasonic Sensors (HC-SR04)
+
 | Power Distribution Wired System | Circuit Diagram |
 | :---: | :---: |
 | <img src="docs/Wired%20Power%20Distribution%20System.jpg" alt="24V LiFePO4 Power Distribution and Embedded Control Testbench" width="100%"> | <img src="docs/Circuit%20Diagram.jpg" alt="Circuit Diagram Reference" width="100%"> |
